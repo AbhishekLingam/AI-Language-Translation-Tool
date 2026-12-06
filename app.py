@@ -77,6 +77,8 @@ def translate():
         })
 
     except Exception as error:
+        print("Gemini error details:", getattr (error, "message", "unknown error"), flush=True)
+            
 
         print("Gemini error:", type(error).__name__,
               getattr(error, "code", ""))
